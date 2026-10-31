@@ -1,0 +1,80 @@
+[
+  {
+    "file": "photos/apple.webp",
+    "source": "https://www.pexels.com/photo/red-apples-2487443/",
+    "author": "Matheus Cenali",
+    "license": "Pexels License",
+    "licenseURL": "https://www.pexels.com/legal-pages/license/",
+    "originalSHA256": "719bda13c1b69e7a2ee77c815894ef46a5b993ea72537f4060e0f79ed37e56ac",
+    "originalSize": [
+      4032,
+      3024
+    ],
+    "changes": "Redimensionamento e conversão WebP; recorte CSS na interface."
+  },
+  {
+    "file": "photos/banana.webp",
+    "source": "https://www.pexels.com/photo/yellow-bananas-6200355/",
+    "author": "Thiago Calamita",
+    "license": "Pexels License",
+    "licenseURL": "https://www.pexels.com/legal-pages/license/",
+    "originalSHA256": "092d6e53ab572255f7b108e0ae5c5556d39a0185265d4d4c8b17761e9361401d",
+    "originalSize": [
+      3024,
+      4032
+    ],
+    "changes": "Redimensionamento e conversão WebP; recorte CSS na interface."
+  },
+  {
+    "file": "photos/citrus.webp",
+    "source": "https://www.pexels.com/photo/oranges-and-citrus-in-a-fruit-tray-2880415/",
+    "author": "monicore",
+    "license": "Pexels License",
+    "licenseURL": "https://www.pexels.com/legal-pages/license/",
+    "originalSHA256": "670b5d0e1ce20473e979cfe17ab51c550e15c8fc5cbbd8070d57a6a16198f337",
+    "originalSize": [
+      2998,
+      4504
+    ],
+    "changes": "Redimensionamento e conversão WebP; recorte CSS na interface."
+  },
+  {
+    "file": "photos/tomato.webp",
+    "source": "https://www.pexels.com/photo/close-up-photography-of-tomatoes-851302/",
+    "author": "Steve A Johnson",
+    "license": "Pexels License",
+    "licenseURL": "https://www.pexels.com/legal-pages/license/",
+    "originalSHA256": "81c698184b4cf59733a91a2ef7e34fed168deda083e32d19a6af6f57f564e907",
+    "originalSize": [
+      3872,
+      2592
+    ],
+    "changes": "Redimensionamento e conversão WebP; recorte CSS na interface."
+  },
+  {
+    "file": "photos/carrot.webp",
+    "source": "https://www.pexels.com/photo/bunch-of-carrots-on-gray-concrete-6502330/",
+    "author": "Markus Spiske",
+    "license": "Pexels License",
+    "licenseURL": "https://www.pexels.com/legal-pages/license/",
+    "originalSHA256": "132fbedeea11ecddfacb437dd013f1196eb1ced31071ec3a01586bbaccaed9c9",
+    "originalSize": [
+      3500,
+      2333
+    ],
+    "changes": "Redimensionamento e conversão WebP; recorte CSS na interface."
+  },
+  {
+    "file": "photos/broccoli.webp",
+    "source": "https://www.pexels.com/photo/fresh-green-broccoli-close-up-in-natural-light-30893315/",
+    "author": "Matheus Bertelli",
+    "license": "Pexels License",
+    "licenseURL": "https://www.pexels.com/legal-pages/license/",
+    "originalSHA256": "d160aaad7a78fa5a087519dc1163a9ca4e4bdd467658f78eec23cc9cad2c1fbb",
+    "originalSize": [
+      4480,
+      6720
+    ],
+    "changes": "Redimensionamento e conversão WebP; recorte CSS na interface."
+  }
+]

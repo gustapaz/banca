@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#174b36" />
+    <title>Banca — a feira cabe na sua sacola</title>
+    <meta
+      name="description"
+      content="Uma feira digital de alimentos de verdade. Explore, escolha por peso e monte sua sacola em uma experiência de compra simulada."
+    />
+    <link rel="canonical" href="https://gustapaz.github.io/banca/" />
+    <meta property="og:title" content="Banca — a feira cabe na sua sacola" />
+    <meta
+      property="og:description"
+      content="Fotografias reais, escolhas por peso e uma sacola cheia de possibilidades. Experiência demonstrativa."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://gustapaz.github.io/banca/" />
+    <meta
+      property="og:image"
+      content="https://gustapaz.github.io/banca/social.jpg"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="skip" href="#catalog">Pular para os alimentos</a>
+    <div class="demo-strip">
+      UMA FEIRA DE DEMONSTRAÇÃO. ALIMENTOS REAIS, COMPRAS SIMULADAS.
+    </div>
+    <header class="masthead">
+      <div class="topline">
+        <a href="/banca/" class="small-brand" aria-label="Banca, início">B.</a>
+        <p>ESCOLHER BEM.<br />LEVAR SÓ O QUE PRECISA.</p>
+        <nav aria-label="Navegação principal">
+          <button class="text-button" id="history-open">
+            Minhas simulações <span id="order-count">0</span></button
+          ><button class="text-button" id="about-open">Como funciona ↗</button>
+        </nav>
+      </div>
+      <h1>BANCA<span aria-hidden="true">✳</span></h1>
+      <div class="under-logo">
+        <p>A FEIRA CABE NA SUA SACOLA.</p>
+        <span>FRUTAS & HORTALIÇAS / POR PESO</span>
+      </div>
+    </header>
+    <main>
+      <section class="photo-window" aria-label="Cores de uma feira de verdade">
+        <img
+          src="/photos/apple.webp"
+          width="1000"
+          height="750"
+          alt="Maçãs vermelhas fotografadas de perto."
+          fetchpriority="high"
+        /><img
+          src="/photos/broccoli.webp"
+          width="667"
+          height="1000"
+          alt="Brócolis verdes em uma banca de mercado."
+        /><img
+          src="/photos/citrus.webp"
+          width="666"
+          height="1000"
+          alt="Laranja, limão e outros cítricos em uma cesta."
+        />
+        <div class="paper-sticker">
+          <span>É FOTO.<br />É FRUTA.<br />É DE VERDADE.</span
+          ><small>SEM IMAGEM GERADA POR IA.</small>
+        </div>
+      </section>
+      <section
+        class="catalog container-fluid"
+        id="catalog"
+        aria-labelledby="catalog-title"
+      >
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">01 / ESCOLHA SEU MIX</span>
+            <h2 id="catalog-title">O que vai<br />na sacola?</h2>
+          </div>
+          <p>
+            Um pouquinho de cada ou mais do seu favorito.<br />Você escolhe o
+            peso, a conta acompanha.
+          </p>
+        </div>
+        <div class="market-toolbar">
+          <div class="category-buttons" role="group" aria-label="Categorias">
+            <button data-category="all" aria-pressed="true">
+              Tudo <small>06</small></button
+            ><button data-category="fruits" aria-pressed="false">Frutas</button
+            ><button data-category="vegetables" aria-pressed="false">
+              Hortaliças
+            </button>
+          </div>
+          <div class="search-sort">
+            <label class="search-field"
+              ><span class="visually-hidden">Buscar alimentos</span
+              ><input
+                id="search"
+                class="form-control"
+                type="search"
+                maxlength="60"
+                placeholder="O que você procura?"
+              /><span aria-hidden="true">⌕</span></label
+            ><label
+              ><span class="visually-hidden">Ordenar alimentos</span
+              ><select id="sort" class="form-select">
+                <option value="featured">Ordem da banca</option>
+                <option value="price">Menor preço / kg</option>
+                <option value="name">Nome A–Z</option>
+              </select></label
+            >
+          </div>
+        </div>
+        <div class="list-heading" aria-hidden="true">
+          <span>ALIMENTO / FOTOGRAFIA REAL</span><span>PREÇO POR KG</span
+          ><span>QUANTO LEVAR?</span><span>SUA ESCOLHA</span>
+        </div>
+        <p id="result-count" class="visually-hidden" role="status"></p>
+        <div id="product-list"></div>
+        <div class="empty-market" id="empty-market" hidden>
+          <h3>Não caiu nessa banca.</h3>
+          <p>Tente outro nome ou volte para todos os alimentos.</p>
+          <button class="solid-button" id="reset-filter">Limpar filtros</button>
+        </div>
+        <p class="catalog-note">
+          Preços e disponibilidade são fictícios. Fotografias ilustram os
+          alimentos, sem representar lotes à venda. Pesos de 250 g a 3 kg por
+          alimento.
+        </p>
+      </section>
+      <section class="market-note">
+        <div class="note-mark" aria-hidden="true">B.</div>
+        <div>
+          <span class="eyebrow"
+            >02 / MENOS DESPERDÍCIO, MAIS POSSIBILIDADES</span
+          >
+          <h2>O talo também<br />tem seu lugar.</h2>
+          <p>
+            Uma sacola pensada começa antes da cozinha. Escolha o peso que faz
+            sentido para sua rotina e descubra sugestões de aproveitamento em
+            cada alimento.
+          </p>
+          <button class="text-button" id="tips-open">
+            Abrir caderno da banca ↗
+          </button>
+        </div>
+        <div class="weight-stamp" aria-hidden="true">
+          250g<br /><span>DE CADA VEZ.</span>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <span>BANCA / PROJETO INDEPENDENTE DE FRONT-END.</span
+      ><button class="text-button" id="credits-open">
+        Fotografias & créditos ↗</button
+      ><a
+        href="https://github.com/gustapaz/banca"
+        target="_blank"
+        rel="noreferrer"
+        >Gustavo Paz · código ↗</a
+      >
+    </footer>
+    <button id="cart-open" class="basket-bar" aria-haspopup="dialog">
+      <span class="basket-icon" aria-hidden="true">▱</span
+      ><span
+        ><b>Sua sacola <small id="cart-count">0 alimentos</small></b
+        ><small id="cart-weight">Vazia por enquanto.</small></span
+      ><strong id="cart-total">R$ 0,00</strong><span aria-hidden="true">↗</span>
+    </button>
+    <div id="notice" class="notice" role="status" hidden>
+      <span></span><button aria-label="Fechar aviso">×</button>
+    </div>
+    <dialog id="cart-dialog" aria-labelledby="cart-title">
+      <div class="dialog-heading">
+        <span>BANCA / SUA ESCOLHA</span
+        ><button class="close-button" data-close aria-label="Fechar sacola">
+          ×
+        </button>
+      </div>
+      <h2 id="cart-title">Sacola boa<br />é a sua.</h2>
+      <div id="cart-content"></div>
+    </dialog>
+    <dialog id="info-dialog" aria-labelledby="info-title">
+      <div class="dialog-heading">
+        <span>BANCA / DE PERTO</span
+        ><button class="close-button" data-close aria-label="Fechar janela">
+          ×
+        </button>
+      </div>
+      <div id="info-content"></div>
+    </dialog>
+    <dialog id="receipt-dialog" aria-labelledby="receipt-title">
+      <div class="dialog-heading">
+        <span>BANCA / SEM COBRANÇA</span
+        ><button
+          class="close-button"
+          data-close
+          aria-label="Fechar comprovante"
+        >
+          ×
+        </button>
+      </div>
+      <h2 id="receipt-title">Só uma<br />simulação. ✓</h2>
+      <div id="receipt-content"></div>
+    </dialog>
+    <noscript
+      ><div class="no-js">
+        <h2>Alimentos de verdade, uma feira demonstrativa.</h2>
+        <p>
+          Maçã, banana, mix de cítricos, tomate, cenoura e brócolis compõem esta
+          banca. Ative JavaScript para filtrar o catálogo, escolher pesos e
+          simular uma sacola. Nenhuma compra real acontece.
+        </p>
+      </div></noscript
+    >
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
